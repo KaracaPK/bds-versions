@@ -3,8 +3,8 @@
   "meta": {
     "schema_version": "1.3.0",
     "repository": "KaracaPK/bds-versions",
-    "workflow_run_id": "49105062907",
-    "last_updated_utc": "2026-12-13T11:40:38Z"
+    "workflow_run_id": "49203900113",
+    "last_updated_utc": "2026-12-14T03:14:18Z"
   },
   "latest": {
     "bedrock": {
