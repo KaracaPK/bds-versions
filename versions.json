@@ -3,8 +3,8 @@
   "meta": {
     "schema_version": "1.3.0",
     "repository": "KaracaPK/bds-versions",
-    "workflow_run_id": "49203900113",
-    "last_updated_utc": "2026-12-14T03:14:18Z"
+    "workflow_run_id": "49429786057",
+    "last_updated_utc": "2026-12-15T00:31:14Z"
   },
   "latest": {
     "bedrock": {
@@ -35,17 +35,17 @@
         }
       },
       "snapshot": {
-        "version": "26.4.1-rc-1",
+        "version": "26.4.1-rc-2",
         "required_java_major": 25,
         "server": {
-          "url": "https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar",
+          "url": "https://piston-data.mojang.com/v1/objects/72db0082fc470512032e6e8da67d56a2b3fee517/server.jar",
           "file_size": "61.21 MB",
-          "sha1": "3421d558ac681505722d22bead7ce1d317265e54"
+          "sha1": "72db0082fc470512032e6e8da67d56a2b3fee517"
         },
         "client": {
-          "url": "https://piston-data.mojang.com/v1/objects/169b30caec84b2da9e35823b8af610f2ef840bd7/client.jar",
+          "url": "https://piston-data.mojang.com/v1/objects/6148398eee83b37f15aed9e559c7bcc17da7695a/client.jar",
           "file_size": "40.65 MB",
-          "sha1": "169b30caec84b2da9e35823b8af610f2ef840bd7"
+          "sha1": "6148398eee83b37f15aed9e559c7bcc17da7695a"
         }
       }
     }
