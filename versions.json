@@ -3,15 +3,15 @@
   "meta": {
     "schema_version": "1.3.0",
     "repository": "KaracaPK/bds-versions",
-    "workflow_run_id": "49429786057",
-    "last_updated_utc": "2026-12-15T00:31:14Z"
+    "workflow_run_id": "49696731027",
+    "last_updated_utc": "2026-12-16T01:53:55Z"
   },
   "latest": {
     "bedrock": {
-      "version": "1.26.70.3",
+      "version": "1.26.71.1",
       "server": {
-        "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.70.3.zip",
-        "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip"
+        "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip",
+        "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.71.1.zip"
       },
       "client": {
         "microsoft_store": "https://apps.microsoft.com/detail/9nblggh2jhxj",
@@ -35,17 +35,17 @@
         }
       },
       "snapshot": {
-        "version": "26.4.1-rc-2",
+        "version": "26.4.1-rc-3",
         "required_java_major": 25,
         "server": {
-          "url": "https://piston-data.mojang.com/v1/objects/72db0082fc470512032e6e8da67d56a2b3fee517/server.jar",
+          "url": "https://piston-data.mojang.com/v1/objects/ba9564c1d7e6599a534629a2c853dd07d1235bcb/server.jar",
           "file_size": "61.21 MB",
-          "sha1": "72db0082fc470512032e6e8da67d56a2b3fee517"
+          "sha1": "ba9564c1d7e6599a534629a2c853dd07d1235bcb"
         },
         "client": {
-          "url": "https://piston-data.mojang.com/v1/objects/6148398eee83b37f15aed9e559c7bcc17da7695a/client.jar",
+          "url": "https://piston-data.mojang.com/v1/objects/300598fc2de7bc7979a4eb58e0b58d546ef1e755/client.jar",
           "file_size": "40.65 MB",
-          "sha1": "6148398eee83b37f15aed9e559c7bcc17da7695a"
+          "sha1": "300598fc2de7bc7979a4eb58e0b58d546ef1e755"
         }
       }
     }
